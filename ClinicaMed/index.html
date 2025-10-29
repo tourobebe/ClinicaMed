@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+
+        <div class="visual-section">
+            <div class="geometric-shape"></div>
+            <img src="images/enfermeira.png" alt="Doutora da Clínica" class="doctor-image">
+        </div>
+
+        <div class="login-section">
+            <div class="login-content">
+                <h1 class="logo">Clínica MED</h1>
+                <h2>Bem-vindo(a)</h2>
+                <p>Acesse sua conta para continuar</p>
+
+                <form class="login-form">
+                    <div class="input-group">
+                        <i class="fas fa-user"></i> <input type="text" id="usuario" placeholder="CPF ou E-mail" required>
+                    </div>
+
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i> <input type="password" id="senha" placeholder="Senha" required>
+                    </div>
+
+                    <div class="options">
+                        <label>
+                            <input type="checkbox"> Lembrar de mim
+                        </label>
+                        <a href="#">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit" class="btn-login">ENTRAR</button>
+                </form>
+
+                <p class="footer-link">Não tem conta? <a href="#">Crie uma aqui</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+/* Configurações básicas e reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte moderna */
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f7fa; /* Fundo claro para contraste */
+}
+
+/* Container principal de duas colunas */
+.login-container {
+    display: flex;
+    width: 900px; /* Largura total da caixa de login */
+    height: 550px; /* Altura fixa para visualização */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Importante para a borda arredondada */
+}
+
+/* === Seção Visual (Esquerda) === */
+.visual-section {
+    flex: 1.2; /* Ocupa um pouco mais de espaço */
+    position: relative;
+    background-color: #fff; /* Fundo branco para a doutora */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Posiciona a imagem mais para baixo */
+}
+
+/* Forma Transversal Azul */
+.geometric-shape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #007BFF; /* Azul Principal da Clínica */
+    /* Cria um corte diagonal ou transversal */
+    clip-path: polygon(0 0, 100% 0, 100% 60%, 0% 100%);
+    opacity: 0.85; /* Leve transparência para modernidade */
+    z-index: 1; /* Fica atrás da doutora */
+}
+
+/* Imagem da Doutora */
+.doctor-image {
+    position: relative;
+    max-height: 100%; /* Ajusta a altura dentro da seção */
+    width: auto;
+    object-fit: contain;
+    z-index: 2; /* Fica na frente da forma */
+    /* Leve ajuste de sombra para dar profundidade, opcional */
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.1)); 
+}
+
+/* === Seção de Login (Direita) === */
+.login-section {
+    flex: 1; /* Ocupa a parte restante */
+    background-color: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 300px;
+}
+
+.logo {
+    color: #007BFF;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.login-section h2 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.login-section p {
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+/* Estilo do Formulário */
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.input-group:focus-within {
+    border-color: #007BFF; /* Destaca ao focar */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.input-group i {
+    color: #007BFF;
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 5px 0;
+    font-size: 1rem;
+}
+
+/* Opções (Lembrar de mim e Esqueceu a senha) */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.85rem;
+}
+
+.options a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+/* Botão de Login */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-login:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Link de rodapé */
+.footer-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.footer-link a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Media Query para Responsividade (Mobile) */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column; /* Empilha as colunas */
+        width: 90%;
+        height: auto;
+        max-width: 450px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .visual-section {
+        display: none; /* Esconde a seção visual no mobile para economizar espaço */
+        /* Se quiser manter um fundo azul simples:
+           min-height: 150px; 
+           background-color: #007BFF; */
+    }
+
+    .login-section {
+        padding: 30px 20px;
+    }
+
+    .login-content {
+        max-width: none;
+    }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica - Dashboard Principal</title>
+    <link rel="stylesheet" href="style-dashboard.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fas fa-heartbeat"></i>
+                <span>**Clínica Saúde**</span>
+            </div>
+            <nav class="main-menu">
+                <a href="dashboard.html" class="menu-item active">
+                    <i class="fas fa-home"></i> Dashboard
+                </a>
+                <a href="agendamentos.html" class="menu-item">
+                    <i class="fas fa-calendar-alt"></i> Agendamentos
+                </a>
+                <a href="pacientes.html" class="menu-item">
+                    <i class="fas fa-users"></i> Pacientes
+                </a>
+                <a href="profissionais.html" class="menu-item">
+                    <i class="fas fa-user-md"></i> Profissionais
+                </a>
+                <a href="relatorios.html" class="menu-item">
+                    <i class="fas fa-chart-line"></i> Relatórios
+                </a>
+            </nav>
+            <div class="logout-section">
+                <a href="index.html" class="menu-item logout">
+                    <i class="fas fa-sign-out-alt"></i> Sair
+                </a>
+            </div>
+        </aside>
+
+        <div class="main-wrapper">
+
+            <header class="navbar">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar pacientes, agendamentos, etc...">
+                </div>
+                <div class="user-info">
+                    <i class="fas fa-bell notification-icon"></i>
+                    <span class="user-name">Dra. Maria de Fátima</span>
+                    <img src="images/profile.jpg" alt="Foto do Perfil" class="profile-pic">
+                </div>
+            </header>
+
+            <main class="main-content">
+                <h1>👋 Bem-vinda, Dra. Maria de Fátima</h1>
+
+                <div class="stats-grid">
+                    <div class="stat-card blue">
+                        <i class="fas fa-procedures"></i>
+                        <h3>Pacientes Agendados Hoje</h3>
+                        <p class="stat-number">12</p>
+                    </div>
+                    <div class="stat-card green">
+                        <i class="fas fa-users-medical"></i>
+                        <h3>Novos Pacientes (Mês)</h3>
+                        <p class="stat-number">45</p>
+                    </div>
+                    <div class="stat-card orange">
+                        <i class="fas fa-clock"></i>
+                        <h3>Próximo Horário</h3>
+                        <p class="stat-detail">14:30 - Maria Silva</p>
+                    </div>
+                </div>
+
+                <div class="content-panel">
+                    <h2>📅 Próximos Agendamentos</h2>
+                    <table class="appointments-table">
+                        <thead>
+                            <tr>
+                                <th>Horário</th>
+                                <th>Paciente</th>
+                                <th>Serviço</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>14:30</td>
+                                <td>Maria Silva</td>
+                                <td>Consulta Geral</td>
+                                <td><span class="status pending">Aguardando</span></td>
+                            </tr>
+                            <tr>
+                                <td>15:00</td>
+                                <td>João Santos</td>
+                                <td>Retorno</td>
+                                <td><span class="status confirmed">Confirmado</span></td>
+                            </tr>
+                            </tbody>
+                    </table>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <script src="script-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica - Agendamentos</title>
+    <link rel="stylesheet" href="style-dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fas fa-heartbeat"></i>
+                <span>**Clínica Saúde**</span>
+            </div>
+            <nav class="main-menu">
+                <a href="dashboard.html" class="menu-item">
+                    <i class="fas fa-home"></i> Dashboard
+                </a>
+                <a href="agendamentos.html" class="menu-item active">
+                    <i class="fas fa-calendar-alt"></i> Agendamentos
+                </a>
+                <a href="pacientes.html" class="menu-item">
+                    <i class="fas fa-users"></i> Pacientes
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-user-md"></i> Profissionais
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-chart-line"></i> Relatórios
+                </a>
+            </nav>
+            <div class="logout-section">
+                <a href="index.html" class="menu-item logout">
+                    <i class="fas fa-sign-out-alt"></i> Sair
+                </a>
+            </div>
+        </aside>
+
+        <div class="main-wrapper">
+
+            <header class="navbar">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar agendamentos por data, nome...">
+                </div>
+                <div class="user-info">
+                    <i class="fas fa-bell notification-icon"></i>
+                    <span class="user-name">Dr(a). [Seu Nome]</span>
+                    <img src="images/profile.jpg" alt="Foto do Perfil" class="profile-pic">
+                </div>
+            </header>
+
+            <main class="main-content">
+                <div class="page-header">
+                    <h1>Agendamentos da Clínica</h1>
+                    <button class="btn-primary"><i class="fas fa-plus"></i> Novo Agendamento</button>
+                </div>
+
+                <div class="agendamentos-grid">
+                    
+                    <div class="calendar-panel content-panel">
+                        <div class="calendar-header">
+                            <button><i class="fas fa-chevron-left"></i></button>
+                            <h2>Outubro 2025</h2>
+                            <button><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <div class="calendar-days-grid">
+                            <div class="day-name">Dom</div>
+                            <div class="day-name">Seg</div>
+                            <div class="day-name">Ter</div>
+                            <div class="day-name">Qua</div>
+                            <div class="day-name">Qui</div>
+                            <div class="day-name">Sex</div>
+                            <div class="day-name">Sáb</div>
+                            
+                            <div class="day-cell old">28</div>
+                            <div class="day-cell old">29</div>
+                            <div class="day-cell old">30</div>
+                            <div class="day-cell">1</div>
+                            <div class="day-cell">2</div>
+                            <div class="day-cell">3</div>
+                            <div class="day-cell">4</div>
+                            <div class="day-cell today has-appointment">5</div>
+                            <div class="day-cell has-appointment">6</div>
+                            <div class="day-cell">7</div>
+                            <div class="day-cell">8</div>
+                            </div>
+                    </div>
+
+                    <div class="daily-schedule-panel content-panel">
+                        <h2>Agenda de Hoje (29/10)</h2>
+                        
+                        <div class="appointment-list">
+                            <div class="schedule-item confirmed">
+                                <span class="time">09:00</span>
+                                <span class="name">Ana Costa</span>
+                                <span class="service">Ortopedia</span>
+                                <i class="fas fa-ellipsis-v options-icon"></i>
+                            </div>
+                            <div class="schedule-item pending">
+                                <span class="time">10:30</span>
+                                <span class="name">Bruno Fernandes</span>
+                                <span class="service">Fisioterapia</span>
+                                <i class="fas fa-ellipsis-v options-icon"></i>
+                            </div>
+                            <div class="schedule-item completed">
+                                <span class="time">11:00</span>
+                                <span class="name">Carlos Mattos</span>
+                                <span class="service">Cardiologia</span>
+                                <i class="fas fa-ellipsis-v options-icon"></i>
+                            </div>
+                            <p class="empty-slot">12:00 - 14:00 (Almoço)</p>
+                            </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
